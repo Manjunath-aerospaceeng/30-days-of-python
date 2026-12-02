@@ -17,6 +17,6 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
 - **Day 03: Control Flow (`if`/`elif`/`else`, `for` & `while` Loops)**
   * Practiced conditional structures using `if`, `elif`, `else`, and `pass`.
   * Implemented `for` loops with `range()` and iterated over collections.
-  * Built `while` loops controlled by conditions, Boolean flags, and loop control statements (`break`, `continue`). Code: [Day 03 Notebook](03.ipynb)
+  * Built `while` loops controlled by conditions and loop control statements (`break`, `continue`). Code: [Day 03 Notebook](03.ipynb)
     
 - **Day 04:** *(In progress...)*
