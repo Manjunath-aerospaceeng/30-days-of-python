@@ -24,4 +24,4 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Explored object identity (`is`) vs. value equality (`==`), membership testing (`in`), and safe float comparisons using `math.isclose()`.
   * Validated runtime data types with `isinstance()` across aerospace telemetry and system-check drills. Code: [Day 04 Notebook](04.ipynb)
     
-- **Day 05:** *(In progress...)*
+- **Day 05:** *(In progress.....)*
