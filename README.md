@@ -19,7 +19,7 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Implemented `for` loops with `range()` and iterated over collections.
   * Built `while` loops controlled by conditions and loop control statements (`break`, `continue`). Code: [Day 03 Notebook](03.ipynb)
 
-**Day 04: Boolean Operations, Identity, Membership & Type Checking**
+- **Day 04: Boolean Operations, Identity, Membership & Type Checking**
   * Practiced logical operators (`and`, `or`, `not`) and boolean reduction functions (`all()`, `any()`) for multi-condition checks.
   * Explored object identity (`is`) vs. value equality (`==`), membership testing (`in`), and safe float comparisons using `math.isclose()`.
   * Validated runtime data types with `isinstance()` across aerospace telemetry and system-check drills. Code: [Day 04 Notebook](04.ipynb)
