@@ -13,5 +13,10 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Practiced string operations (`+`, `*`, `len()`, `\n`) and type casting.
   * Explored Boolean logic, comparison operators, floating-point precision (`round()`), and `if`/`else` conditionals.
   * Implemented Python collection types (`list`, `tuple`, `set`, `dict`) and mutable vs. immutable behavior. Code: [Day 02 Notebook](02.ipynb)
+
+- **Day 03: Control Flow (`if`/`elif`/`else`, `for` & `while` Loops)**
+  * Practiced conditional structures using `if`, `elif`, `else`, and `pass`.
+  * Implemented `for` loops with `range()` and iterated over collections.
+  * Built `while` loops controlled by conditions and loop control statements (`break`, `continue`). Code: [Day 03 Notebook](03.ipynb)
     
-- **Day 02:** *(In progress...)*
+- **Day 04:** *(In progress...)*
