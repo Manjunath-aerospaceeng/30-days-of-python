@@ -29,4 +29,4 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Generated evenly spaced numerical arrays using `numpy.linspace()` for flight altitude profiling.
   * Revised Days 01–04 concepts (data types, conditionals, loops, boolean logic, and type checking) through aerospace telemetry and sensor-filtering drills. Code: [Day 05 Notebook](05.ipynb)
   
-- **Day 06:** *(In progress.....)*
+- **Day 07:** *(In progress.....)*
