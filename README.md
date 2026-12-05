@@ -28,5 +28,10 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Learned how Python iterables work (`__iter__`, `iter()`) and practiced index-based (`range(len())`) vs. direct iteration over lists and strings.
   * Generated evenly spaced numerical arrays using `numpy.linspace()` for flight altitude profiling.
   * Revised Days 01–04 concepts (data types, conditionals, loops, boolean logic, and type checking) through aerospace telemetry and sensor-filtering drills. Code: [Day 05 Notebook](05.ipynb)
-  
+
+- **Day 06: `enumerate()`, Tuple Unpacking & Loop Control (`break`, `continue`, `pass`)**
+  * Practiced `enumerate()` for clean `(index, value)` iteration, tuple unpacking, and custom `start` indexing.
+  * Implemented loop control statements (`break`, `continue`, and `pass`) to manage flow and build code templates.
+  * Applied these concepts to launch stage sequencing, pressure telemetry filtering, and stall angle-of-attack detection. Code: [Day 06 Notebook](06.ipynb)
+    
 - **Day 07:** *(In progress.....)*
