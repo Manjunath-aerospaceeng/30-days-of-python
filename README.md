@@ -23,5 +23,10 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Practiced logical operators (`and`, `or`, `not`) and boolean reduction functions (`all()`, `any()`) for multi-condition checks.
   * Explored object identity (`is`) vs. value equality (`==`), membership testing (`in`), and safe float comparisons using `math.isclose()`.
   * Validated runtime data types with `isinstance()` across aerospace telemetry and system-check drills. Code: [Day 04 Notebook](04.ipynb)
-    
-- **Day 05:** *(In progress.....)*
+
+- **Day 05: Iterables, NumPy `linspace()` & Days 01–04 Revision**
+  * Learned how Python iterables work (`__iter__`, `iter()`) and practiced index-based (`range(len())`) vs. direct iteration over lists and strings.
+  * Generated evenly spaced numerical arrays using `numpy.linspace()` for flight altitude profiling.
+  * Revised Days 01–04 concepts (data types, conditionals, loops, boolean logic, and type checking) through aerospace telemetry and sensor-filtering drills. Code: [Day 05 Notebook](05.ipynb)
+  
+- **Day 06:** *(In progress.....)*
