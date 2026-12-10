@@ -1,4 +1,4 @@
-# 30 Days of Python 🐍
+# 30 Days of Pytho 🐍
 
 Tracking my 30-day commitment to learning Python through daily hands-on coding, exercises, and mini-projects.
 
