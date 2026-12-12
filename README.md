@@ -34,4 +34,4 @@ Tracking my 30-day commitment to learning Python through daily hands-on coding, 
   * Implemented loop control statements (`break`, `continue`, and `pass`) to manage flow and build code templates.
   * Applied these concepts to launch stage sequencing, pressure telemetry filtering, and stall angle-of-attack detection. Code: [Day 06 Notebook](06.ipynb)
     
-- **Day 07:** *(In progress......)*                           
+- **Day 07:** *(In progress.......)*                           
